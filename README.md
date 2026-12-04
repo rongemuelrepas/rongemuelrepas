@@ -1,66 +1,59 @@
 <!-- 1. NAME BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=RON%20GEMUEL%20REPAS&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=BSIT%20Student%20%7C%20Aspiring%20Software%20%26%20Cloud%20Developer&descSize=18&descAlignY=58" width="100%" alt="Ron Gemuel Repas Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=RON%20GEMUEL%20REPAS&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=BSIT%20Student%20%7C%20Coding%20%26%20Database%20Management&descSize=18&descAlignY=58" width="100%" alt="Ron Gemuel Repas Banner" />
 </div>
 
 ---
 
 ## About Me
 
-Hi, I'm **Ron Gemuel Repas**, a **Bachelor of Science in Information Technology (BSIT)** student passionate about building practical software, exploring cloud technologies, and sharpening my problem-solving skills.
-
-- **Background:** Information Technology undergraduate actively earning industry-recognized certifications alongside academic coursework.
-- **Interests:** Software development, cloud computing, databases, AI fundamentals, and modern web technologies.
-- **Goals:** Build real-world projects, contribute to open-source communities, and grow into a well-rounded software and cloud engineer.
+I am **Ron Gemuel Repas**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program.
 
 ---
 
 ## Education
 
-**New Era University**  
-*Bachelor of Science in Information Technology (BSIT)*  
+**BS Information Technology**  
+New Era University  
 `2025 – Present`
 
 ---
 
 ## Certifications
 
-| Certification | Issuing Organization | Date Earned | Verification |
-| :--- | :--- | :--- | :--- |
-| Oracle Cloud Infrastructure Certified AI Foundations Associate | Oracle | November 15, 2026 | [Verify Badge](https://catalog-education.oracle.com/pls/certview/sharebadge?id=C9997952C362BEF4D5F803C8BA2B19F1E0F511ED3166E4009C6C80DDBF43799D) |
-| Oracle AI Database Certified Foundations Associate | Oracle | November 15, 2026 | [Verify Badge](https://catalog-education.oracle.com/pls/certview/sharebadge?id=19DE8DDA0C4A569E2D013468E56C405AAF3C568FC97417E8DD65E6A201A24E22) |
-| Oracle Cloud Infrastructure Certified Foundations Associate | Oracle | November 15, 2026 | [Verify Badge](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1F8BAF43AC262080983CC6775ABAD50AC05920270D00BF7420E99CC0572BBB16) |
-| SQL and Relational Databases 101 | Cognitive Class (IBM) | November 8, 2026 | [Verify Certificate](https://courses.cognitiveclass.ai/certificates/815ab138070e4ba6b4df053486f52628) |
+| Certification | Issuing Organization | Date Earned |
+| :--- | :--- | :--- |
+| [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=C9997952C362BEF4D5F803C8BA2B19F1E0F511ED3166E4009C6C80DDBF43799D) | Oracle | November 15, 2026 |
+| [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=19DE8DDA0C4A569E2D013468E56C405AAF3C568FC97417E8DD65E6A201A24E22) | Oracle | November 15, 2026 |
+| [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1F8BAF43AC262080983CC6775ABAD50AC05920270D00BF7420E99CC0572BBB16) | Oracle | November 15, 2026 |
+| [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/815ab138070e4ba6b4df053486f52628) | Cognitive Class (IBM) | November 8, 2026 |
 
 ---
 
-## Tech Stack
+## Skill Sets
 
-**Languages**  
+**Programming**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Cloud, Databases & Tools**  
-![Oracle](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Databases**  
+![IBM DB2 Cloud](https://img.shields.io/badge/IBM_DB2_Cloud-054ADA?style=for-the-badge&logoColor=white)
+
+**Tools**  
+![Lucidchart](https://img.shields.io/badge/Lucidchart-F97B22?style=for-the-badge&logoColor=white)
+![Jaspersoft Studio](https://img.shields.io/badge/Jaspersoft_Studio-006699?style=for-the-badge&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ---
 
-## Socials
+## You May Reach Me At
 
 <div align="left">
-  <a href="https://github.com/rongemuelrepas" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="mailto:rongemuel@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/rongemuelrepas" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
